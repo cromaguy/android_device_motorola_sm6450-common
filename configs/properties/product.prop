@@ -32,6 +32,16 @@ bluetooth.profile.pbap.server.enabled=true
 # e-SIM
 masterclear.allow_retain_esim_profiles_after_fdr=true
 
+# IMS
+persist.vendor.ims.cam_sensor_delay=20
+persist.vendor.ims.display_delay=40
+persist.vendor.ims.playout_delay=50
+persist.vendor.radio.force_gba_over_isim_app=1
+persist.vendor.radio.jbims=1
+persist.vendor.vt.supported=1
+ro.gwfcactivation.disabled_carriers=1187,1779,2119,2120,10000,10013,10021,10022,2525,2526,2527,10029,2024,2025,2027,2028,2029,2031,2534,2538,2539,10012,10028,1492,28,1839
+persist.sys.carrier_config_controller_support=true
+
 # Media
 media.stagefright.audio.deep=false
 
